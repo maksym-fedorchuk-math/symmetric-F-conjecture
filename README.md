@@ -3,7 +3,9 @@ AI assisted push to verify symmetric F-conjecture for $\overline M_{0,n}$ for $n
 
 ## Code and computational results
 
-The complete verified range is through 74 markings: 17,022 strict partitions, 4,723,234 proper cuts and 155,232 singleton equalities. The folders below contain the Python programs from the published archives and selected replay outputs. Each folder preserves the verifier version used for its corresponding dataset.
+The unpointed symmetric F-conjecture is verified through 77 markings. The releases for [75 markings](https://github.com/maksym-fedorchuk-math/symmetric-F-conjecture/releases/tag/unpointed-n75-v1), [76 markings](https://github.com/maksym-fedorchuk-math/symmetric-F-conjecture/releases/tag/unpointed-n76-v1), [77 markings](https://github.com/maksym-fedorchuk-math/symmetric-F-conjecture/releases/tag/unpointed-n77-v1) each include exact certificates, a standalone Python verifier, and replay output.
+
+The original release through 74 markings covers 17,022 strict partitions, 4,723,234 proper cuts and 155,232 singleton equalities. The folders below contain the Python programs from the published archives and selected replay outputs. Each folder preserves the verifier version used for its corresponding dataset.
 
 - [Through 66](through-66/), [67–70](67-70/), [71](71/), [72](72/), [73](73/), [74](74/)
 - [Uniform family certificates and transfer algorithms](uniform-transfer/)
