@@ -1,2 +1,12 @@
 # symmetric-F-conjecture
 AI assisted push to verify symmetric F-conjecture for $\overline M_{0,n}$ for $n\geq 45$
+
+## Code and computational results
+
+The complete verified range is through 74 markings: 17,022 strict partitions, 4,723,234 proper cuts and 155,232 singleton equalities. The folders below contain the Python programs from the published archives and selected replay outputs. Each folder preserves the verifier version used for its corresponding dataset.
+
+- [Through 66](through-66/), [67–70](67-70/), [71](71/), [72](72/), [73](73/), [74](74/)
+- [Uniform family certificates and transfer algorithms](uniform-transfer/)
+- [Consecutive-masses example and exact replay output](gap-one-replay/)
+
+Download the complete certificate data and SQLite databases from [release v1.0.0](https://github.com/maksym-fedorchuk-math/symmetric-F-conjecture/releases/tag/v1.0.0). Follow the [replay instructions](REPLAY.md) from each extracted archive. [SHA-256 checksums](SHA256SUMS.txt) identify the eight archive files.

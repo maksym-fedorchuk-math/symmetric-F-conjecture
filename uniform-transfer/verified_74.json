@@ -1,0 +1,18 @@
+{
+  "n": 74,
+  "cases": 3037,
+  "by_length": {
+    "9": 2592,
+    "10": 423,
+    "11": 22,
+    "12": 0
+  },
+  "proper_cuts": 871819,
+  "singletons": 27800,
+  "restricted": 40,
+  "reused": 0,
+  "phase_seconds": {
+    "generate": 3175.9353095279585,
+    "replay": 60.848256817974374
+  }
+}

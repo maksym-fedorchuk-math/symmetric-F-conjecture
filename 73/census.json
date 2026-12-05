@@ -1,0 +1,13 @@
+{
+  "total": 73,
+  "counts_by_length": {
+    "9": 2194,
+    "10": 340,
+    "11": 15,
+    "12": 0
+  },
+  "marked_exact_replay": 2549,
+  "expected": 2549,
+  "proper_cuts": 725244,
+  "singletons": 23311
+}
