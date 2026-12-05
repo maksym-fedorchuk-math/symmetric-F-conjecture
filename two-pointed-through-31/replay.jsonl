@@ -1,0 +1,17 @@
+{"genus":28,"name":"g28-1","weights":[1,2,3,4,5,6,7,0,0],"rows":2565,"proper":246,"singletons":9,"terms":11903,"orderCount":40320}
+{"genus":29,"name":"g29-1","weights":[1,2,3,4,5,6,7,1,0],"rows":2845,"proper":246,"singletons":9,"terms":11969,"orderCount":40320}
+{"genus":29,"name":"g29-2","weights":[1,2,3,4,5,6,8,0,0],"rows":2845,"proper":246,"singletons":9,"terms":12210,"orderCount":25920}
+{"genus":30,"name":"g30-1","weights":[1,2,3,4,5,6,7,2,0],"rows":3145,"proper":246,"singletons":9,"terms":12024,"orderCount":40320}
+{"genus":30,"name":"g30-2","weights":[1,2,3,4,5,6,7,1,1],"rows":3145,"proper":246,"singletons":9,"terms":12037,"orderCount":40320}
+{"genus":30,"name":"g30-3","weights":[1,2,3,4,5,6,8,1,0],"rows":3145,"proper":246,"singletons":9,"terms":12214,"orderCount":25920}
+{"genus":30,"name":"g30-4","weights":[1,2,3,4,5,6,9,0,0],"rows":3145,"proper":246,"singletons":9,"terms":12697,"orderCount":40320}
+{"genus":30,"name":"g30-5","weights":[1,2,3,4,5,7,8,0,0],"rows":3145,"proper":246,"singletons":9,"terms":12801,"orderCount":40320}
+{"genus":31,"name":"g31-1","weights":[1,2,3,4,5,6,7,3,0],"rows":3465,"proper":246,"singletons":9,"terms":12119,"orderCount":40320}
+{"genus":31,"name":"g31-2","weights":[1,2,3,4,5,6,7,2,1],"rows":3465,"proper":246,"singletons":9,"terms":12010,"orderCount":40320}
+{"genus":31,"name":"g31-3","weights":[1,2,3,4,5,6,8,2,0],"rows":3465,"proper":246,"singletons":9,"terms":12280,"orderCount":25920}
+{"genus":31,"name":"g31-4","weights":[1,2,3,4,5,6,8,1,1],"rows":3465,"proper":246,"singletons":9,"terms":12288,"orderCount":25920}
+{"genus":31,"name":"g31-5","weights":[1,2,3,4,5,6,9,1,0],"rows":3465,"proper":246,"singletons":9,"terms":12803,"orderCount":40320}
+{"genus":31,"name":"g31-6","weights":[1,2,3,4,5,7,8,1,0],"rows":3465,"proper":246,"singletons":9,"terms":12911,"orderCount":40320}
+{"genus":31,"name":"g31-7","weights":[1,2,3,4,5,6,10,0,0],"rows":3465,"proper":246,"singletons":9,"terms":13074,"orderCount":12672}
+{"genus":31,"name":"g31-8","weights":[1,2,3,4,5,7,9,0,0],"rows":3465,"proper":246,"singletons":9,"terms":13388,"orderCount":40320}
+{"genus":31,"name":"g31-9","weights":[1,2,3,4,6,7,8,0,0],"rows":3465,"proper":246,"singletons":9,"terms":13083,"orderCount":25920}
