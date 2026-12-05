@@ -13,4 +13,4 @@ Download the complete certificate data and SQLite databases from [release v1.0.0
 
 ## One-pointed companion
 
-[The one-pointed F-conjecture through genus 43](one-pointed-through-43/) includes the five new rational cut certificates and a cumulative exact verifier. The [through-42 companion](one-pointed-through-42/) gives the general reduction and the earlier certificates. This is separate from the symmetric sweep above.
+[The one-pointed F-conjecture through genus 45](one-pointed-through-45/) adds the genus-44 and genus-45 certificates, including the first ten-block case. The [through-43 companion](one-pointed-through-43/) covers the preceding replays, and the [through-42 companion](one-pointed-through-42/) gives the geometric reduction. This is separate from the symmetric sweep above.
