@@ -13,4 +13,4 @@ Download the complete certificate data and SQLite databases from [release v1.0.0
 
 ## One-pointed companion
 
-[The one-pointed F-conjecture through genus 46](one-pointed-through-46/) adds 26 certificates. The [through-45 companion](one-pointed-through-45/) includes the preceding genus-44 and genus-45 cases. The [through-43 companion](one-pointed-through-43/) covers the preceding replays, and the [through-42 companion](one-pointed-through-42/) gives the geometric reduction. This is separate from the symmetric sweep above.
+[The one-pointed F-conjecture through genus 47](one-pointed-through-47/) adds 34 certificates, bringing the total to 98. The [through-46 companion](one-pointed-through-46/) includes the preceding 26 cases. The [through-45 companion](one-pointed-through-45/) includes the preceding genus-44 and genus-45 cases. The [through-43 companion](one-pointed-through-43/) covers the preceding replays, and the [through-42 companion](one-pointed-through-42/) gives the geometric reduction. This is separate from the symmetric sweep above.
