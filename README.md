@@ -10,3 +10,7 @@ The complete verified range is through 74 markings: 17,022 strict partitions, 4,
 - [Consecutive-masses example and exact replay output](gap-one-replay/)
 
 Download the complete certificate data and SQLite databases from [release v1.0.0](https://github.com/maksym-fedorchuk-math/symmetric-F-conjecture/releases/tag/v1.0.0). Follow the [replay instructions](REPLAY.md) from each extracted archive. [SHA-256 checksums](SHA256SUMS.txt) identify the eight archive files.
+
+## One-pointed companion
+
+[The one-pointed F-conjecture through genus 42](one-pointed-through-42/) includes the proof, six rational cut certificates, and a standalone exact verifier. This is separate from the symmetric sweep above.

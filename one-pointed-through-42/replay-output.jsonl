@@ -1,0 +1,8 @@
+{"census":[[36,1,[]],[37,1,[]],[38,2,[]],[39,3,[]],[40,4,["g40"]],[41,6,["g41"]],[42,7,["g42-1","g42-2","g42-3","g42-4"]]]}
+{"weights":[1,2,3,4,6,7,8,9,40],"rows":1841,"proper":246,"singletons":9,"terms":8673,"orderCount":"40320"}
+{"weights":[1,2,3,5,6,7,8,9,41],"rows":1981,"proper":246,"singletons":9,"terms":9116,"orderCount":"40320"}
+{"weights":[1,2,3,4,6,7,8,11,42],"rows":2128,"proper":246,"singletons":9,"terms":9269,"orderCount":"40320"}
+{"weights":[1,2,3,4,6,7,9,10,42],"rows":2128,"proper":246,"singletons":9,"terms":9238,"orderCount":"40320"}
+{"weights":[1,2,3,5,6,7,8,10,42],"rows":2128,"proper":246,"singletons":9,"terms":9249,"orderCount":"40320"}
+{"weights":[1,2,4,5,6,7,8,9,42],"rows":2128,"proper":246,"singletons":9,"terms":9242,"orderCount":"40320"}
+{"certificates":6,"cuts":1476,"singletons":54,"terms":54787}
