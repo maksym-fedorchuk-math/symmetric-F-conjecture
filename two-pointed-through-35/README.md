@@ -1,0 +1,30 @@
+# A two-pointed extension through genus 35
+
+By the Gibney–Keel–Morrison bridge theorem, in characteristic different from 2 it suffices to prove the F-conjecture on the flag space with g ordinary labels and two fixed labels A and B. Work on its genus-zero cover with an S_g-invariant F-nef divisor and use the signed cut convention, including -psi on singletons. On an attaching spine, two blocks containing only ordinary marks and having equal size can be merged and then split again by the Effective Boundary Lemma. The permutation exchanging these two blocks fixes A and B, so the same cut identity as in the one-pointed argument applies.
+
+After merging equal ordinary blocks, if A and B lie on one block, nine total blocks require eight distinct positive ordinary sizes, whose minimum sum is 36. If A and B lie on separate blocks, nine total blocks require seven distinct positive ordinary sizes, whose minimum sum is 28. Ten total blocks still require at least 36 ordinary marks. Strong F through eight therefore handles all spines with eight or fewer blocks. The remaining spines consist of seven strictly increasing positive ordinary sizes and two special blocks. Their ordinary masses are nonnegative and sum to the remaining ordinary marks. We order the two special masses up to exchanging A and B. The assertion applies to every divisor, so transport by this relabeling also covers the exchanged case. There are one, two, five, nine, seventeen and twenty-eight exceptional lists at genera 28, 29, 30, 31, 32 and 33 respectively. [Gibney–Keel–Morrison, (0.3)](https://arxiv.org/pdf/math/0006208#page=2) · [Fedorchuk–Mellit, Strong F through eight and equal-mass ascent](https://arxiv.org/html/2507.12434v2)
+
+Orient a cut away from A and write its threshold as f_0(s) if B is absent and f_1(s) if B is present, with s the number of ordinary marks. The ambient coefficient space has 2g+1 coordinates, including the signed singleton thresholds. The first type of rooted F-inequality has B with A and the three other branches have positive ordinary counts a≤b≤c. All terms use f_0. In the second type, the first non-root branch contains B and has a≥0 ordinary marks. The remaining two branches have 1≤b≤c. The first-branch, first-and-second, first-and-third and three-branch union terms use f_1. All other terms use f_0. Both types allow a+b+c≤g because A is on the last branch. This gives 2,565, 2,845, 3,145 and 3,465 rows at genera 28–31, 3,806 rows at genus 32, and 4,169 rows at genus 33.
+
+The graph certificate averages cyclic complete-graph edge weights over oriented orders fixing A. For an edge i–j and arc interior S use half of f(S+i)+f(S+j)−f(S)−f(S+i+j), with f evaluating the signed split in the chosen orientation. Complementarity gives the same formula on the other arc. A cut restriction selects the cyclic orders for which that cut has at most four circular transitions. For more than one restriction, the eligible orders satisfy each one.
+
+
+Adding ordinary labels to the two fixed-mark blocks transports a cut certificate. With A as the root, adding masses dA and dB to those blocks leaves every f_0(s) term unchanged and replaces each f_1(s) term by f_1(s+dB). Pure F rows retain their branch masses. Mixed rows replace the ordinary mass a of the branch containing B by a+dB, and remain valid at genus g+dA+dB. The substitution therefore preserves each rational certificate and each singleton equality. It also preserves which oriented orders meet the cut restrictions. 
+At genus 34 there are 47 attaching lists. Thirty-six transport from lower genera and eleven have zero ordinary mass at the fixed marks. At genus 35 there are 73 lists, with 58 transported cases and fifteen zero-mass cases. Each transported witness comes directly from the zero-mass list with the same ordinary block weights.
+
+Most lists use a single cyclic-order average. The case with ordinary masses (1,2,3,4,5,8,12) at genus 35 uses the sum of the two graphs formed by the restriction lists [21,63,95] and [31,59,95], normalized by the combined order count. Each eligible occurrence contributes one unit. The verifier also supports unequal integer multiplicities for different families of orders.
+
+## The last genus-34 list
+
+For ordinary masses (1,2,3,4,6,8,10) and zero fixed-block ordinary masses, fix a base graph and let its scaled cut slack on mask s be ℓ_s. The four relevant masks are 122, 130, 133 and 250. For the region with ℓ_s ≥ 0 at all four masks, verify every cut using the ambient F rows and those four inequalities. On the complementary region, at least one ℓ_s is nonpositive. For each such s verify all cuts with a second graph, using the ambient F rows and the extra inequality −ℓ_s ≥ 0. All five witnesses check identical singleton thresholds. Every F-nef cut function belongs to at least one of these five regions. The closure of the regions covers equality along their walls. The same reasoning and witnesses transport to the unique genus-35 list obtained by adding one ordinary mark to a fixed block. The verifier reconstructs the four wall rows from the base graph, checks their coordinate substitution, and replays the certificate in each region.
+
+| Genus | Attaching lists | Proper-cut replays | Singleton replays | Nonnegative rational terms |
+| ---: | ---: | ---: | ---: | ---: |
+| 34 | 47 | 12,546 | 459 | 698,665 |
+| 35 | 73 | 18,942 | 693 | 1,074,567 |
+
+Cumulatively the verifier covers 182 attaching lists. It checks 46,740 proper cut identities, 1,710 singleton equalities and 2,578,713 nonnegative rational terms. Each cone cover contributes one attaching list and five branch replays. The same stratal nefness argument gives the two-pointed F-conjecture through genus 35 in characteristic different from 2.
+
+## Replay
+
+Keep the [through-33 companion](../two-pointed-through-33/) as a sibling directory and place the 30 new witness files in this directory's `certificates/`. Run `node verify.mjs` and compare the output with [replay.jsonl](replay.jsonl). Two transcript rows include separate results for the five cone regions.
