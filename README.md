@@ -21,6 +21,8 @@ Download the complete certificate data and SQLite databases from [release v1.0.0
 
 ## Two-pointed companion
 
+[The two-pointed F-conjecture through genus 36](two-pointed-through-36/) adds 114 attaching lists, bringing the total to 296 in characteristic different from 2. This includes the first ten-block spine.
+
 [The two-pointed F-conjecture through genus 35](two-pointed-through-35/) adds 120 attaching lists, bringing the total to 182 in characteristic different from 2. The companion includes exact certificates, a verifier and replay output.
 
 [The two-pointed F-conjecture through genus 33](two-pointed-through-33/) adds 28 certificates, bringing the total to 62, in characteristic different from 2. The [through-32 companion](two-pointed-through-32/) documents the previous frontier. The [through-31 companion](two-pointed-through-31/) gives the geometric reduction and earlier certificates.
